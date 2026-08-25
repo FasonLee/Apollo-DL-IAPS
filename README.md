@@ -1,3 +1,5 @@
+
+
 # 参考线平滑
 
 ## 1. Discrete Points Smoother
@@ -245,9 +247,9 @@ cd ..
 mkdir build && cd build
 cmake ..
 make -j8
-./DiscretePointsSmoother
+./femsmoother
 ```
 
 ## 5. 路径平滑效果  
 ![Image text](https://github.com/FasonLee/Apollo-DL-IAPS/blob/master/pictures/Compare_1.svg)  
-![Image text](https://github.com/FasonLee/Apollo-DL-IAPS/blob/master/pictures/Compare_2.svg)  
+![Image text](https://github.com/FasonLee/Apollo-DL-IAPS/blob/master/pictures/Compare_2.svg)
